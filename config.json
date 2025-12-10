@@ -2,5 +2,6 @@
     "appName" :"projectmanager",
     "version" : "1.0.0",
     "env" : "developement",
-    "theme" : "dark"
+    "theme" : "dark",
+    "mode":"enhanced"
 }
